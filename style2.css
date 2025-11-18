@@ -24,6 +24,14 @@ body{
 	align-items: center;
 }
 
+.form1 input {
+	border-radius: 7px;
+}
+.form1 textarea{
+	border-radius: 7px;
+}
+	
+
 .about-container{
 	display: flex;
 	flex-direction: row;
